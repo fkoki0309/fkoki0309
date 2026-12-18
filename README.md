@@ -8,7 +8,7 @@
 <a href="https://github.com/fkoki0309"><img src="https://komarev.com/ghpvc/?username=fkoki0309&style=for-the-badge&color=b3122e&label=PROFILE+VIEWS" alt="profile views" /></a>
 <a href="https://github.com/fkoki0309?tab=followers"><img src="https://img.shields.io/github/followers/fkoki0309?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=000000&color=1f8f45" alt="followers" /></a>
 
-<h3>🎅 Christmas まであと <b>7</b> 日！ 🎅</h3>
+<h3>🎅 Christmas まであと <b>6</b> 日！ 🎅</h3>
 
 </div>
 
