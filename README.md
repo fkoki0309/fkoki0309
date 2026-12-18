@@ -3,7 +3,7 @@
 
 <img width="100%" src="assets/christmas/header.svg" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=FFD700&center=true&vCenter=true&width=520&lines=Merry+Christmas%21+%F0%9F%8E%85;Ho+Ho+Ho%21+%F0%9F%8E%81;May+your+code+compile+on+the+first+try+%F0%9F%8E%84;All+I+want+for+Christmas+is+green+CI+%E2%9C%85;Happy+Holidays+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=E8364B&center=true&vCenter=true&width=520&lines=Merry+Christmas%21+%F0%9F%8E%85;Ho+Ho+Ho%21+%F0%9F%8E%81;May+your+code+compile+on+the+first+try+%F0%9F%8E%84;All+I+want+for+Christmas+is+green+CI+%E2%9C%85;Happy+Holidays+%E2%9C%A8" alt="Typing SVG" />
 
 <a href="https://github.com/fkoki0309"><img src="https://komarev.com/ghpvc/?username=fkoki0309&style=for-the-badge&color=b3122e&label=PROFILE+VIEWS" alt="profile views" /></a>
 <a href="https://github.com/fkoki0309?tab=followers"><img src="https://img.shields.io/github/followers/fkoki0309?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=000000&color=1f8f45" alt="followers" /></a>
