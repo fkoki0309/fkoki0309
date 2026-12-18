@@ -1,0 +1,31 @@
+{
+  "name": "christmas",
+  "description": "クリスマス（黒 × 赤 × 緑 × ゴールド）",
+  "period": {
+    "start": "12-01",
+    "end": "12-25"
+  },
+  "header_gradient": "0:000000,50:7a0f1c,100:0b4d23",
+  "footer_gradient": "0:0b4d23,50:7a0f1c,100:000000",
+  "header_title": "🎄 Merry Christmas 🎄",
+  "header_desc": "Koki Furue  -  Web / Backend Developer",
+  "header_font": "ffffff",
+  "typing_color": "FFD700",
+  "typing_lines": [
+    "Merry Christmas! 🎅",
+    "Happy Holidays ✨",
+    "TypeScript | Go | Python"
+  ],
+  "badge_color": "b3122e",
+  "views_color": "b3122e",
+  "about_emoji": "🎁",
+  "title_color": "ff4d5e",
+  "text_color": "e6e6e6",
+  "icon_color": "2ecc71",
+  "border_color": "1f5c32",
+  "stroke_color": "7a0f1c",
+  "ring_color": "2ecc71",
+  "fire_color": "ffd700",
+  "dates_color": "9a9a9a",
+  "footer_message": "<p align=\"center\">❄️ ☃️ ❄️ &nbsp; Thanks for visiting & Happy Holidays! &nbsp; ❄️ ☃️ ❄️</p>\n"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "newyear",
+  "description": "お正月（黒 × 紅白 × 金）",
+  "period": {
+    "start": "12-26",
+    "end": "01-07"
+  },
+  "header_gradient": "0:000000,60:3d0a0a,100:8a6d1d",
+  "footer_gradient": "0:8a6d1d,40:3d0a0a,100:000000",
+  "header_title": "🎍 Happy New Year 🎍",
+  "header_desc": "Koki Furue  -  Web / Backend Developer",
+  "header_font": "ffffff",
+  "typing_color": "F5D76E",
+  "typing_lines": [
+    "あけましておめでとうございます 🎍",
+    "今年もよろしくお願いします 🙏",
+    "TypeScript | Go | Python"
+  ],
+  "badge_color": "a8862b",
+  "views_color": "a8862b",
+  "about_emoji": "🎍",
+  "title_color": "f5d76e",
+  "text_color": "e6e6e6",
+  "icon_color": "e0383e",
+  "border_color": "5a4614",
+  "stroke_color": "8a6d1d",
+  "ring_color": "e0383e",
+  "fire_color": "f5d76e",
+  "dates_color": "9a9a9a",
+  "footer_message": "<p align=\"center\">🌅 今年もいいコードを書こう 🌅</p>\n"
+}

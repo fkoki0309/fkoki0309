@@ -1,0 +1,50 @@
+name: Update seasonal theme
+
+on:
+  schedule:
+    - cron: "5 15 * * *"   # 毎日 00:05 JST（UTC 15:05）
+  workflow_dispatch:
+    inputs:
+      theme:
+        description: "テーマを強制する場合のみ指定（base / christmas / newyear）"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths:
+      - template.md
+      - themes/**
+      - scripts/**
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate README
+        run: |
+          if [ -n "${{ inputs.theme }}" ]; then
+            python3 scripts/update_readme.py --theme "${{ inputs.theme }}"
+          else
+            python3 scripts/update_readme.py
+          fi
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No changes"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: update seasonal theme"
+          git push
