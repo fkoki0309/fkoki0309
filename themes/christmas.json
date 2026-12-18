@@ -13,10 +13,12 @@
   "typing_color": "FFD700",
   "typing_lines": [
     "Merry Christmas! 🎅",
-    "Happy Holidays ✨",
-    "TypeScript | Go | Python"
+    "Ho Ho Ho! 🎁",
+    "May your code compile on the first try 🎄",
+    "All I want for Christmas is green CI ✅",
+    "Happy Holidays ✨"
   ],
-  "badge_color": "b3122e",
+  "badge_color": "1f8f45",
   "views_color": "b3122e",
   "about_emoji": "🎁",
   "title_color": "ff4d5e",
@@ -27,5 +29,15 @@
   "ring_color": "2ecc71",
   "fire_color": "ffd700",
   "dates_color": "9a9a9a",
-  "footer_message": "<p align=\"center\">❄️ ☃️ ❄️ &nbsp; Thanks for visiting & Happy Holidays! &nbsp; ❄️ ☃️ ❄️</p>\n"
+  "footer_message": "",
+  "tech_emoji": "🎄",
+  "stats_emoji": "⛄",
+  "header_image": "assets/christmas/header.svg",
+  "footer_image": "assets/christmas/footer.svg",
+  "divider_image": "assets/christmas/divider.svg",
+  "countdown": {
+    "to": "12-25",
+    "before": "<h3>🎅 Christmas まであと <b>{days}</b> 日！ 🎅</h3>",
+    "on": "<h3>🎄 Merry Christmas!! 🎄</h3>"
+  }
 }

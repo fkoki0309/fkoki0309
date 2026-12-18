@@ -22,5 +22,7 @@
   "ring_color": "ffffff",
   "fire_color": "ffffff",
   "dates_color": "8a8a8a",
-  "footer_message": ""
+  "footer_message": "",
+  "tech_emoji": "🛠",
+  "stats_emoji": "📊"
 }

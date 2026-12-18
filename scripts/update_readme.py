@@ -16,10 +16,6 @@ from zoneinfo import ZoneInfo
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 THEMES_DIR = ROOT / "themes"
 
-# URLの中に埋め込むのでエンコードが必要なキー
-URL_TEXT_KEYS = {"header_title", "header_desc"}
-
-
 def load_themes():
     return {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in THEMES_DIR.glob("*.json")}
 
@@ -40,15 +36,64 @@ def pick_theme(themes, today: dt.date):
     return "base"
 
 
-def render(template: str, theme: dict) -> str:
-    values = {}
+CAPSULE = "https://capsule-render.vercel.app/api?type=waving"
+# テンプレートに直接は埋め込まず、スクリプトで組み立てるキー
+BUILD_ONLY_KEYS = {
+    "name", "description", "period", "header_image", "footer_image", "divider_image", "countdown",
+    "header_gradient", "footer_gradient", "header_title", "header_desc", "header_font",
+}
+
+
+def build_header(theme):
+    """自作SVGがあればそれを、なければ capsule-render の波形ヘッダーを使う"""
+    if theme.get("header_image"):
+        return f'<img width="100%" src="{theme["header_image"]}" alt="header" />'
+    q = urllib.parse.quote
+    return (
+        f'<img width="100%" src="{CAPSULE}&color={theme["header_gradient"]}&height=180&section=header'
+        f'&text={q(theme["header_title"], safe="")}&fontColor={theme["header_font"]}&fontSize=48&fontAlignY=38'
+        f'&desc={q(theme["header_desc"], safe="")}&descAlignY=58&descSize=18" />'
+    )
+
+
+def build_footer(theme):
+    if theme.get("footer_image"):
+        return f'<img width="100%" src="{theme["footer_image"]}" alt="footer" />'
+    return f'<img width="100%" src="{CAPSULE}&color={theme["footer_gradient"]}&height=100&section=footer" />'
+
+
+def build_divider(theme):
+    if theme.get("divider_image"):
+        return f'<img width="100%" src="{theme["divider_image"]}" alt="" />\n\n'
+    return ""
+
+
+def build_countdown(theme, today: dt.date):
+    """countdown.to（MM-DD）までの日数を表示。当日は countdown.on を表示"""
+    cd = theme.get("countdown")
+    if not cd:
+        return ""
+    month, day = map(int, cd["to"].split("-"))
+    target = dt.date(today.year, month, day)
+    if target < today:
+        target = target.replace(year=today.year + 1)
+    days = (target - today).days
+    text = cd["on"] if days == 0 else cd["before"].format(days=days)
+    return f"\n{text}\n"
+
+
+def render(template: str, theme: dict, today: dt.date) -> str:
+    values = {
+        "header": build_header(theme),
+        "footer": build_footer(theme),
+        "divider": build_divider(theme),
+        "countdown": build_countdown(theme, today),
+    }
     for key, val in theme.items():
-        if key in ("name", "description", "period"):
+        if key in BUILD_ONLY_KEYS:
             continue
         if key == "typing_lines":
             val = ";".join(urllib.parse.quote_plus(line) for line in val)
-        elif key in URL_TEXT_KEYS:
-            val = urllib.parse.quote(val, safe="")
         values[key] = val
     out = template
     for key, val in values.items():
@@ -72,7 +117,7 @@ def main():
         raise SystemExit(f"テーマが見つかりません: {name}（候補: {', '.join(sorted(themes))}）")
 
     template = (ROOT / "template.md").read_text(encoding="utf-8")
-    (ROOT / "README.md").write_text(render(template, themes[name]), encoding="utf-8")
+    (ROOT / "README.md").write_text(render(template, themes[name], today), encoding="utf-8")
     print(f"{today} -> theme: {name}")
 
 

@@ -27,5 +27,7 @@
   "ring_color": "e0383e",
   "fire_color": "f5d76e",
   "dates_color": "9a9a9a",
-  "footer_message": "<p align=\"center\">🌅 今年もいいコードを書こう 🌅</p>\n"
+  "footer_message": "<p align=\"center\">🌅 今年もいいコードを書こう 🌅</p>\n",
+  "tech_emoji": "🛠",
+  "stats_emoji": "📊"
 }
