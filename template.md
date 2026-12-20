@@ -30,7 +30,7 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=fkoki0309&show_icons=true&count_private=true&bg_color=000000&title_color={{title_color}}&text_color={{text_color}}&icon_color={{icon_color}}&border_color={{border_color}}&border_radius=8" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fkoki0309&layout=compact&langs_count=8&bg_color=000000&title_color={{title_color}}&text_color={{text_color}}&border_color={{border_color}}&border_radius=8" />
   <br/>
-  <img src="https://streak-stats.demolab.com?user=fkoki0309&background=000000&border={{border_color}}&stroke={{stroke_color}}&ring={{ring_color}}&fire={{fire_color}}&currStrNum={{title_color}}&sideNums={{title_color}}&currStrLabel={{title_color}}&sideLabels={{text_color}}&dates={{dates_color}}&border_radius=8" />
+  <img src="https://streak-stats.demolab.com?user=fkoki0309&background=000000&border={{border_color}}&stroke={{stroke_color}}&ring={{ring_color}}&fire={{fire_color}}&currStreakNum={{title_color}}&sideNums={{title_color}}&currStreakLabel={{title_color}}&sideLabels={{text_color}}&dates={{dates_color}}&border_radius=8" />
 </div>
 {{footer_message}}
 {{footer}}

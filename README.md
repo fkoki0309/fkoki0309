@@ -36,7 +36,7 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=fkoki0309&show_icons=true&count_private=true&bg_color=000000&title_color=ff4d5e&text_color=e6e6e6&icon_color=2ecc71&border_color=1f5c32&border_radius=8" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fkoki0309&layout=compact&langs_count=8&bg_color=000000&title_color=ff4d5e&text_color=e6e6e6&border_color=1f5c32&border_radius=8" />
   <br/>
-  <img src="https://streak-stats.demolab.com?user=fkoki0309&background=000000&border=1f5c32&stroke=7a0f1c&ring=2ecc71&fire=ffd700&currStrNum=ff4d5e&sideNums=ff4d5e&currStrLabel=ff4d5e&sideLabels=e6e6e6&dates=9a9a9a&border_radius=8" />
+  <img src="https://streak-stats.demolab.com?user=fkoki0309&background=000000&border=1f5c32&stroke=7a0f1c&ring=2ecc71&fire=ffd700&currStreakNum=ff4d5e&sideNums=ff4d5e&currStreakLabel=ff4d5e&sideLabels=e6e6e6&dates=9a9a9a&border_radius=8" />
 </div>
 
 <img width="100%" src="assets/christmas/footer.svg" alt="footer" />
