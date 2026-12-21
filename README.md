@@ -12,7 +12,7 @@
 ## 🎁 About Me
 
 - 🎓 LLM に関する研究をしている B4 です
-- 💻 Web 開発のインターンに参加しています
+- 💻 主に Web 開発をしています
 - 🔥 日々精進中
 
 <img width="100%" src="assets/christmas/divider.svg" alt="" />
