@@ -4,12 +4,12 @@
   "header_gradient": "0:000000,100:3a3a3a",
   "footer_gradient": "0:3a3a3a,100:000000",
   "header_title": "Koki Furue",
-  "header_desc": "Web / Backend Developer",
+  "header_desc": "Web Engineer",
   "header_font": "ffffff",
   "typing_color": "E6E6E6",
   "typing_lines": [
     "TypeScript | Go | Python",
-    "Learning by building 🛠"
+    "Learning by Building 🛠"
   ],
   "badge_color": "2b2b2b",
   "views_color": "000000",

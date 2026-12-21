@@ -131,7 +131,7 @@
 <circle cx="1029.3" cy="260.5" r="5.5" fill="#ff3b4e" filter="url(#glow)"><animate attributeName="opacity" values="1;0.35;1" dur="1.4s" begin="1.3s" repeatCount="indefinite"/></circle>
 <polygon points="1060.0,77.0 1063.5,86.1 1073.3,86.7 1065.7,92.9 1068.2,102.3 1060.0,97.0 1051.8,102.3 1054.3,92.9 1046.7,86.7 1056.5,86.1" fill="#ffd700" filter="url(#glow)"><animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite"/></polygon>
 <text x="600" y="150" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="bold" font-size="72" fill="url(#gold)" filter="url(#glow)">Merry Christmas</text>
-<text x="600" y="198" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#e6e6e6" letter-spacing="2">Koki Furue  ·  Web / Backend Developer</text>
+<text x="600" y="198" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#e6e6e6" letter-spacing="2">Koki Furue  ·  Web Engineer</text>
 <path d="M0,290 Q150,268 300,286 T600,286 T900,290 T1200,282 V320 H0 Z" fill="#f4f8ff"/>
 <circle cx="81.9" cy="-10" r="2.4" fill="#fff" opacity="1.00"><animate attributeName="cy" from="-10" to="330" dur="14.6s" begin="-1.7s" repeatCount="indefinite"/><animate attributeName="cx" values="81.9;106.7;81.9" dur="7.3s" begin="-1.7s" repeatCount="indefinite"/></circle>
 <circle cx="255.0" cy="-10" r="2.6" fill="#fff" opacity="0.76"><animate attributeName="cy" from="-10" to="330" dur="11.4s" begin="-0.8s" repeatCount="indefinite"/><animate attributeName="cx" values="255.0;265.3;255.0" dur="5.7s" begin="-0.8s" repeatCount="indefinite"/></circle>

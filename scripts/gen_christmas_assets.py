@@ -128,7 +128,7 @@ def header():
 {tree(rnd, 140, 285, 190)}
 {tree(rnd, 1060, 285, 190)}
 <text x="600" y="150" text-anchor="middle" font-family="{FONT}" font-style="italic" font-weight="bold" font-size="72" fill="url(#gold)" filter="url(#glow)">Merry Christmas</text>
-<text x="600" y="198" text-anchor="middle" font-family="{FONT}" font-size="24" fill="#e6e6e6" letter-spacing="2">Koki Furue  ·  Web / Backend Developer</text>
+<text x="600" y="198" text-anchor="middle" font-family="{FONT}" font-size="24" fill="#e6e6e6" letter-spacing="2">Koki Furue  ·  Web Engineer</text>
 <path d="M0,{H - 30} Q150,{H - 52} 300,{H - 34} T600,{H - 34} T900,{H - 30} T1200,{H - 38} V{H} H0 Z" fill="#f4f8ff"/>
 {snow(rnd, 90, H)}
 </svg>
