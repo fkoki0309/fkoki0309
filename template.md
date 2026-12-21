@@ -10,7 +10,7 @@
 ## {{about_emoji}} About Me
 
 - 🎓 LLM に関する研究をしている B4 です
-- 💻 Web 開発のインターンに参加しています
+- 💻 Web 開発を中心に活動しています
 - 🔥 日々精進中
 
 {{divider}}## {{tech_emoji}} Tech Stack
