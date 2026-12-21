@@ -8,11 +8,8 @@
   "header_font": "ffffff",
   "typing_color": "E6E6E6",
   "typing_lines": [
-    "TypeScript | Go | Python",
-    "Learning by Building 🛠"
+    "TypeScript | Go | Python"
   ],
-  "badge_color": "2b2b2b",
-  "views_color": "000000",
   "about_emoji": "🖤",
   "title_color": "ffffff",
   "text_color": "c9c9c9",

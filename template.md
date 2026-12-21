@@ -4,9 +4,6 @@
 {{header}}
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color={{typing_color}}&center=true&vCenter=true&width=520&lines={{typing_lines}}" alt="Typing SVG" />
-
-<a href="https://github.com/fkoki0309"><img src="https://komarev.com/ghpvc/?username=fkoki0309&style=for-the-badge&color={{views_color}}&label=PROFILE+VIEWS" alt="profile views" /></a>
-<a href="https://github.com/fkoki0309?tab=followers"><img src="https://img.shields.io/github/followers/fkoki0309?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=000000&color={{badge_color}}" alt="followers" /></a>
 {{countdown}}
 </div>
 
