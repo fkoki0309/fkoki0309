@@ -4,8 +4,6 @@ on:
   schedule:
     - cron: "5 0 * * *"    # 毎日 0:05（日本時間）
       timezone: "Asia/Tokyo"
-    - cron: "17 22 21 12 *" # 一時的: timezone 指定の動作確認用（確認後に消す）
-      timezone: "Asia/Tokyo"
   workflow_dispatch:
     inputs:
       theme:
