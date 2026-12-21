@@ -11,9 +11,9 @@
 
 ## 🎁 About Me
 
-- 🌱 TypeScript / Go を中心に Web アプリを作っています
-- 📚 最近は ネットワーク（TCP/IP）や AI エンジニアリングも勉強中
-- ✍️ 手を動かして学んだことをアウトプットしています
+- LLMに関する研究をしているB4です
+- Web開発のインターンに参加中です
+- 日々精進
 
 <img width="100%" src="assets/christmas/divider.svg" alt="" />
 
@@ -22,7 +22,7 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,go,python,c,react,svelte,html,css&perline=9&theme=dark" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,laravel,docker,git,github,githubactions,vscode,linux&perline=8&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nodejs,laravel,docker,git,github,githubactions,vscode&perline=8&theme=dark" />
 </p>
 
 <img width="100%" src="assets/christmas/divider.svg" alt="" />
