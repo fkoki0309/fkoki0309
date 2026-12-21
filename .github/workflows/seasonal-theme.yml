@@ -6,9 +6,10 @@ on:
   workflow_dispatch:
     inputs:
       theme:
-        description: "テーマを強制する場合のみ指定（base / christmas / newyear）"
-        required: false
-        default: ""
+        description: "テーマを強制する（auto なら日付で自動選択）"
+        type: choice
+        options: [auto, base, christmas, newyear]
+        default: auto
   push:
     branches: [main]
     paths:
@@ -32,9 +33,11 @@ jobs:
           python-version: "3.12"
 
       - name: Generate README
+        env:
+          THEME: ${{ inputs.theme }}
         run: |
-          if [ -n "${{ inputs.theme }}" ]; then
-            python3 scripts/update_readme.py --theme "${{ inputs.theme }}"
+          if [ -n "$THEME" ] && [ "$THEME" != "auto" ]; then
+            python3 scripts/update_readme.py --theme "$THEME"
           else
             python3 scripts/update_readme.py
           fi
