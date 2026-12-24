@@ -5,7 +5,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=E8364B&center=true&vCenter=true&width=520&lines=Merry+Christmas%21+%F0%9F%8E%85;Ho+Ho+Ho%21+%F0%9F%8E%81;May+your+code+compile+on+the+first+try+%F0%9F%8E%84;All+I+want+for+Christmas+is+green+CI+%E2%9C%85;Happy+Holidays+%E2%9C%A8" alt="Typing SVG" />
 
-<h3>🎅 Christmas まであと <b>1</b> 日！ 🎅</h3>
+<h3>🎄 Merry Christmas!! 🎄</h3>
 
 </div>
 
