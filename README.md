@@ -17,16 +17,12 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,go,python,c,react,svelte,html,css&perline=9&theme=dark" />
-  <br/>
   <img src="https://skillicons.dev/icons?i=nodejs,laravel,docker,git,github,githubactions,vscode&perline=8&theme=dark" />
 </p>
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=fkoki0309&show_icons=true&count_private=true&bg_color=000000&title_color=f5d76e&text_color=e6e6e6&icon_color=e0383e&border_color=5a4614&border_radius=8" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=fkoki0309&layout=compact&langs_count=8&bg_color=000000&title_color=f5d76e&text_color=e6e6e6&border_color=5a4614&border_radius=8" />
-  <br/>
   <img src="https://streak-stats.demolab.com?user=fkoki0309&background=000000&border=5a4614&stroke=8a6d1d&ring=e0383e&fire=f5d76e&currStreakNum=f5d76e&sideNums=f5d76e&currStreakLabel=f5d76e&sideLabels=e6e6e6&dates=9a9a9a&border_radius=8" />
 </div>
 <p align="center">🌅 今年もいいコードを書こう 🌅</p>
